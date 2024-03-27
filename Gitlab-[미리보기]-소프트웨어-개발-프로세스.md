@@ -28,7 +28,8 @@ Gitlab Repository에 들어가면 있는 왼쪽 설정 탭의 순서는 **소프
 		- docker를 사용한다면 cluster 자동 구성
 		- Environments 구성 : Terraform, Ansible 등의 툴을 이용한다.
 			- +) Ansible은 다중 서버 구성, Device의 구성에 유리
-		Pasted image 20240327161602.png
+		![Pasted image 20240327161602](https://github.com/Shape95/devops-portal/assets/62497897/4b9e24e4-728e-4d9a-a243-aeed0a11eea2)
+
 8. **Monitor**
 	- 서버 CPU 사용량 관리, 메모리 용량 관리 등 툴들로 자동 구성 후 Slack에 자동 알림기능까지 구성 가능
 	![Pasted image 20240327161756](https://github.com/Shape95/devops-portal/assets/62497897/434e6d1e-d48a-4b71-bdba-c155e81e0ea2)
